@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "947107844490",
+    "firebase_url": "https://games777-default-rtdb.firebaseio.com",
+    "project_id": "games777",
+    "storage_bucket": "games777.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947107844490:android:c7d9f26771298a34a47873",
+        "android_client_info": {
+          "package_name": "com.carrom.carrom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyADtESOocb1KILPvzZmcQkw7GLV0G7tGzY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

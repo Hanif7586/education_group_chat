@@ -1,0 +1,22 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "games777",
+          "appId": "1:947107844490:android:c7d9f26771298a34a47873",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "games777",
+          "configurations": {
+            "android": "1:947107844490:android:c7d9f26771298a34a47873",
+            "ios": "1:947107844490:ios:2d4babbe8aadff07a47873"
+          }
+        }
+      }
+    }
+  }
+}
